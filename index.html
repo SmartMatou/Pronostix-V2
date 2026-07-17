@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pronostix — Pronostics fictifs entre amis</title>
+<meta name="description" content="Pronostix : application de simulation de pronostics sportifs, 100% fictive, sans argent réel.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="topbar">
+  <div class="brand">
+    <div class="brand__mark">P</div>
+    <div class="brand__name">Prono<span>stix</span></div>
+  </div>
+  <div class="topbar__actions" id="topbarActions">
+    <!-- injecté par JS selon session -->
+  </div>
+</header>
+
+<!-- Contenu principal -->
+<main class="app-main" id="app"></main>
+
+<!-- Bet slip -->
+<button class="betslip-fab hidden" id="betslipFab">
+  🎟️ Mon ticket <span class="count" id="betslipCount">0</span>
+</button>
+<div class="betslip hidden" id="betslipPanel"></div>
+
+<!-- Navigation basse -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Navigation principale"></nav>
+
+<!-- Zone modale -->
+<div id="modalRoot"></div>
+
+<!-- Toasts -->
+<div class="toast-stack" id="toastStack"></div>
+
+<!-- Célébration de gain -->
+<div id="winFlashRoot"></div>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
